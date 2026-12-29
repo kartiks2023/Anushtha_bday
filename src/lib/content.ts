@@ -357,7 +357,7 @@ export const COMPLIMENTS = [
   "Snowyy ki taraf se ek extra compliment tumhare liye!",
   "Galat ho gaya? Koi nahi — tumhari hansi ne answer cover kar diya.",
   "Plot twist: option alag nikla, Roseyy bilkul sahi hai.",
-  "Snowyy confuse ho sakta hai, par tumhari vibe nahi.",
+  "Snowyy confuse ho sakti hai, par tumhari vibe nahi.",
 ];
 
 export const WARM_NOTES = [
