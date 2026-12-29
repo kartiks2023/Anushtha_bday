@@ -15,7 +15,7 @@ I hope tumhari life hamesha happiness, success aur beautiful moments se bhari ra
 Stay happy, keep smiling and never stop being yourself.
 
 From,
-Tumhara Snowyy ❄️`;
+Tumharii Snowyy ❄️`;
 
 export type Chapter = {
   kicker: string;
