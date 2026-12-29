@@ -82,7 +82,7 @@ export const CHAPTERS: Chapter[] = [
     kicker: "Chapter 7",
     title: "A Few Promises",
     paragraphs: [
-      "From Snowyy, simply and honestly. Nothing grand. Just things I want to keep.",
+      "From one girl to another, with love and honesty. Nothing grand. Just a few promises I want to keep.",
     ],
   },
 ];
