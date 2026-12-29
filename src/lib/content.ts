@@ -362,7 +362,6 @@ export const COMPLIMENTS = [
 
 export const WARM_NOTES = [
   "Hehe, yeh wala Snowyy ko pasand aaya.",
-  "Hehe, I like it my roseyyy...",
   "Bilkul tumhari si baat.",
   "Yeh answer thoda zyada pyaara nikla.",
   "Snowyy is quietly smiling at this one.",
