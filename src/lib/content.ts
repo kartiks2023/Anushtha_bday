@@ -325,7 +325,7 @@ export const QUESTIONS: Question[] = [
     accept: 0,
   },
   {
-    prompt: "Snowyy tumhe kya bulata hai?",
+    prompt: "Snowyy tumhe kya bulati haii?",
     options: ["Merii Roseyy.", "Merii Princess."],
     accept: 0,
   },
@@ -343,7 +343,7 @@ export const QUESTIONS: Question[] = [
     prompt: "Roseyy, kya tumhe pata hai ki tum Snowyy ke liye kitni special ho?",
     options: ["Of course!", "Maybe..."],
     accept: 0,
-    gentle: "Maybe nahi, Roseyy. Snowyy confirm karta hai — tum bohot special ho.",
+    gentle: "Maybe nahi, Roseyy. Snowyy confirm karti hai — tum bohot special ho.",
   },
 ];
 
@@ -362,6 +362,7 @@ export const COMPLIMENTS = [
 
 export const WARM_NOTES = [
   "Hehe, yeh wala Snowyy ko pasand aaya.",
+  "Hehe, I like it my roseyyy...",
   "Bilkul tumhari si baat.",
   "Yeh answer thoda zyada pyaara nikla.",
   "Snowyy is quietly smiling at this one.",
