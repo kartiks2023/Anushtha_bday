@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "For Merii Roseyy",
+      "hasCanvas": false,
+      "bodyTextLen": 208,
+      "bodyTextHash": "30d9d937270f1fb778619b0ff3d4a0a15e6c5a7c4f73bad74e1364294a600aa4",
+      "bodyTextPrefix": "FOR ANUSHTHA Heyyy Merii Roseyy! 🌹 Someone has created a little",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "For Merii Roseyy",
+      "hasCanvas": false,
+      "bodyTextLen": 201,
+      "bodyTextHash": "80ce89ed3d89e28f06f7108933ce3c516f506579432e36041ae4ca1e7e170d34",
+      "bodyTextPrefix": "FOR ANUSHTHA Heyyy Merii Roseyy! 🌹 Someone has created a little",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
